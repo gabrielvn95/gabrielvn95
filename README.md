@@ -1,56 +1,52 @@
-<pre>
- ██████╗  █████╗ ██████╗ ██████╗ ██╗███████╗██╗     
-██╔════╝ ██╔══██╗██╔══██╗██╔══██╗██║██╔════╝██║     
-██║  ███╗███████║██████╔╝██████╔╝██║█████╗  ██║     
-██║   ██║██╔══██║██╔══██╗██╔══██╗██║██╔══╝  ██║     
-╚██████╔╝██║  ██║██████╔╝██║  ██║██║███████╗███████╗
- ╚═════╝ ╚═╝  ╚═╝╚═════╝ ╚═╝  ╚═╝╚═╝╚══════╝╚══════╝
-</pre>
-
-<img src="https://readme-typing-svg.demolab.com?font=VT323&size=26&pause=1200&color=33FF33&background=000000&width=620&lines=%3E+FULL+STACK+DEVELOPER+-+BRAZIL;%3E+C%23+%2F%2F+ASP.NET+CORE+%2F%2F+SQL+SERVER;%3E+LOADING+COFFEE.EXE...+OK" alt="terminal" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&pause=1000&color=D97757&background=1A1A1A&width=620&height=45&lines=%3E+gabriel+--whoami;%3E+full+stack+developer+%C2%B7+C%23+%C2%B7+ASP.NET+Core;%3E+thinking..." alt="terminal" />
 
 ```text
-C:\USERS\GABRIEL> type about.txt
+╭────────────────────────────────────────────────────╮
+│ ✻ Welcome to gabriel.dev!                          │
+│                                                    │
+│   /help for help, /contact to say hi               │
+│                                                    │
+│   cwd: /home/gabriel/brazil                        │
+╰────────────────────────────────────────────────────╯
 
-  Full stack developer from Brazil.
-  I build web apps end to end: the SQL Server database,
-  the ASP.NET Core back-end and the screens people use.
+> who is gabriel?
 
-  I like well-designed tables, indexes in the right place
-  and code that is still easy to change months later.
-  Clean Architecture and SOLID are part of how I work.
+⏺ Gabriel Vieira Nogueira is a full stack developer from Brazil.
+  He builds web apps end to end: the SQL Server database, the
+  ASP.NET Core back-end and the screens people actually use.
 
-  I also write E2E tests with Appium + Ruby, so nobody
-  has to click through the regression tests by hand.
+⏺ Read(about.md)
+  ⎿  Cares about well-designed tables, indexes in the right place
+     and code that's still easy to change months later.
+     Works with Clean Architecture, MVC and SOLID.
 
-C:\USERS\GABRIEL> dir /stack
+⏺ Bash(cat stack.json)
+  ⎿  backend   : C#, ASP.NET Core MVC, Entity Framework Core, REST APIs
+     database  : SQL Server (queries, indexes, procedures), PostgreSQL
+     frontend  : JavaScript, HTML5, CSS3, Bootstrap, Angular
+     testing   : Appium + Ruby (E2E, regression)
+     tools     : Visual Studio, SSMS, Postman, Git/GitHub, CI/CD
 
-  BACKEND   <DIR>   C#  ASP.NET-CORE-MVC  EF-CORE  REST-APIS
-  DATABASE  <DIR>   SQL-SERVER  POSTGRESQL  PROCEDURES  INDEXES
-  FRONTEND  <DIR>   JAVASCRIPT  HTML5  CSS3  BOOTSTRAP  ANGULAR
-  TESTING   <DIR>   APPIUM  RUBY
-  TOOLS     <DIR>   VISUAL-STUDIO  SSMS  POSTMAN  GIT  CI-CD
+⏺ Update Todos
+  ⎿  ☒ Model the relational database
+     ☒ Build the ASP.NET Core MVC back-end
+     ☒ Add secure authentication and session control
+     ☒ Export reports to Excel
+     ☒ Automate E2E regression with Appium + Ruby
+     ☒ Ship it through CI/CD
+     ☐ Learn something new this week
 
-C:\USERS\GABRIEL> _
+⏺ Done. Gabriel is open to new projects and conversations.
+
+> /contact
 ```
 
 <p>
-  <img src="https://img.shields.io/badge/C%23-000000?style=flat-square&logo=dotnet&logoColor=33FF33&labelColor=000000&color=000000"/>
-  <img src="https://img.shields.io/badge/ASP.NET_CORE-000000?style=flat-square&logo=dotnet&logoColor=33FF33"/>
-  <img src="https://img.shields.io/badge/SQL_SERVER-000000?style=flat-square"/>
-  <img src="https://img.shields.io/badge/JAVASCRIPT-000000?style=flat-square&logo=javascript&logoColor=33FF33"/>
-  <img src="https://img.shields.io/badge/BOOTSTRAP-000000?style=flat-square&logo=bootstrap&logoColor=33FF33"/>
-  <img src="https://img.shields.io/badge/RUBY-000000?style=flat-square&logo=ruby&logoColor=33FF33"/>
-  <img src="https://img.shields.io/badge/APPIUM-000000?style=flat-square&logo=appium&logoColor=33FF33"/>
-  <img src="https://img.shields.io/badge/GIT-000000?style=flat-square&logo=git&logoColor=33FF33"/>
+  <a href="https://www.linkedin.com/in/gabriel-vieira-nogueira-85170828a/"><img src="https://img.shields.io/badge/linkedin-1A1A1A?style=for-the-badge&logo=linkedin&logoColor=D97757"/></a>
+  <a href="mailto:gabrielsantossim.nogueira4@gmail.com"><img src="https://img.shields.io/badge/email-1A1A1A?style=for-the-badge&logo=gmail&logoColor=D97757"/></a>
+  <a href="https://instagram.com/gabriel___noguer"><img src="https://img.shields.io/badge/instagram-1A1A1A?style=for-the-badge&logo=instagram&logoColor=D97757"/></a>
 </p>
 
 ```text
-C:\USERS\GABRIEL> contact.bat
+? for shortcuts                                   ⏵⏵ open to work
 ```
-
-<p>
-  <a href="https://www.linkedin.com/in/gabriel-vieira-nogueira-85170828a/"><img src="https://img.shields.io/badge/[_LINKEDIN_]-000000?style=for-the-badge&logo=linkedin&logoColor=33FF33"/></a>
-  <a href="mailto:gabrielsantossim.nogueira4@gmail.com"><img src="https://img.shields.io/badge/[_EMAIL_]-000000?style=for-the-badge&logo=gmail&logoColor=33FF33"/></a>
-  <a href="https://instagram.com/gabriel___noguer"><img src="https://img.shields.io/badge/[_INSTAGRAM_]-000000?style=for-the-badge&logo=instagram&logoColor=33FF33"/></a>
-</p>
