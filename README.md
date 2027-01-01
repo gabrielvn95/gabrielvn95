@@ -1,5 +1,5 @@
 <h1>Gabriel Vieira </h1>
-<p><b>Full Stack Developer</b> · Brazil 🇧🇷</p>
+<p><b>Full Stack Developer Nogueira</b> · Brazil 🇧🇷</p>
 
 <h3>About</h3>
 <p>
