@@ -1,4 +1,4 @@
-<h1>Gabriel Vieira </h1>
+<h1>Gabriel Vieira Nogueira</h1>
 <p><b>Full Stack Developer Nogueira</b> · Brazil 🇧🇷</p>
 
 <h3>About</h3>
